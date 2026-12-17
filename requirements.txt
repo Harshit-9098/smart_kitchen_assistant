@@ -1,11 +1,14 @@
 streamlit
-langchain
+pandas
+altair
+python-dotenv
 langchain-core
+langchain-google-genai
 langchain-community
-langchain-openai
+langchain-text-splitters
 langchain-huggingface
 langgraph
 faiss-cpu
 pypdf
-python-dotenv
 sentence-transformers
+
